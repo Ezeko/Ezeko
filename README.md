@@ -64,10 +64,14 @@
     <td width="50%" valign="top">
       <h3>🛠️ Open Source Contributions</h3>
       <p>Maintaining developer utilities and community packages:</p>
-      <ul>
-        <li><code><a href="https://github.com/Ezeko/package-one">package-one</a></code> — Utility package for mobile/backend integration.</li>
-        <li><code><a href="https://github.com/Ezeko/package-two">package-two</a></code> — Open-source helper library for developer productivity.</li>
-      </ul>
+     ### 🛠 Open Source Contributions
+
+Maintaining security-first developer infrastructure and FinTech SDKs on npm ([https://npmjs.com](https://npmjs.com)):
+
+- **[webhookshield](https://npmjs.com)** — Zero-dependency, edge-compatible TypeScript/Node.js library for cryptographic webhook signature verification (Stripe, GitHub, Clerk, Shopify, Lemon Squeezy, Resend).
+- **[Nomba Node.js SDK](https://npmjs.com)** — Type-safe Node.js SDK for integrating Nomba payment infrastructure, transfers, and virtual accounts.
+- **[Mobilenig Enterprise](https://npmjs.com)** — Maintained TypeScript/Node.js wrapper (`v2.x`) for utility, airtime, and automated billing APIs.
+
     </td>
   </tr>
 </table>
