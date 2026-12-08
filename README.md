@@ -3,13 +3,13 @@
 <div align="left">
   <h3>Senior Software Engineer | Flutter • Backend Engineering • DevOps • FinTech</h3>
   <p>
-    Building robust payment infrastructure, high-performance cross-platform mobile apps, cloud-native APIs, and AI-driven automation systems. Focused on high availability, clean architecture, and delivering seamless user experiences.
+    Building resilient payment infrastructure, high-performance cross-platform mobile apps, cloud-native APIs, and security-first open-source developer tools. Focused on clean architecture, high availability, and seamless user experiences.
   </p>
 
   <p>
     <a href="https://linkedin.com/in/ezekiel-adejobi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/Ezeko"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://github.com/ezeko"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" /></a>
+    <a href="https://github.com/Ezeko"><img src="https://shields.io" alt="GitHub" /></a>
+    <a href="https://npmjs.com"><img src="https://shields.io" alt="npm" /></a>
     <a href="mailto:adejobiezekieladewole2017@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
@@ -18,22 +18,68 @@
 
 ## ⚡ What I Build
 
-```
+```text
 💳 Payment Infrastructure  ───► Secure transaction processors, crypto exchanges & ledger systems
+🛡️ Open-Source Tooling     ───► Edge-compatible webhook security, semantic caching & FinTech SDKs
 📱 Flutter Applications     ───► Production-ready, clean-architecture iOS & Android apps
 ☁️ Cloud-Native APIs       ───► High-concurrency microservices, REST & GraphQL endpoints
-🤖 AI-Powered Automation    ───► Intelligent expense tracking, LLM integrations & workflow automation
 ```
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Open Source & npm Packages
+
+Maintaining security-first developer utilities and FinTech SDKs on **[npm (~ezeko)](https://npmjs.com)**:
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com">webhookshield</a></h3>
+      <p>Zero-dependency, edge-compatible TypeScript/Node.js library for cryptographic webhook signature verification across Stripe, GitHub, Clerk, Shopify, Lemon Squeezy, and Resend.</p>
+      <p>
+        <a href="https://npmjs.com"><img src="https://shields.io" alt="npm version" /></a>
+        <img src="https://shields.io" alt="TypeScript" />
+        <img src="https://shields.io" alt="Zero Dependencies" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com">semanticcache</a></h3>
+      <p>Intelligent semantic caching layer designed to reduce LLM API latency and token costs by serving contextually similar responses at the edge.</p>
+      <p>
+        <img src="https://shields.io" alt="TypeScript" />
+        <img src="https://shields.io" alt="AI Infrastructure" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏦 <a href="https://npmjs.com">Nomba Node.js SDK</a></h3>
+      <p>Type-safe Node.js SDK for integrating Nomba payment infrastructure, transfers, webhooks, and virtual accounts cleanly into backend services.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://shields.io" alt="FinTech SDK" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://npmjs.com">Mobilenig Enterprise</a></h3>
+      <p>Actively maintained TypeScript/Node.js wrapper (<code>v2.x</code>) for automated utility, airtime, and enterprise billing API integrations.</p>
+      <p>
+        <img src="https://shields.io" alt="TypeScript" />
+        <img src="https://shields.io" alt="Maintained" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured Production Platforms
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
       <h3>📦 WakaSend</h3>
-      <p><b>Peer-to-peer parcel delivery platform</b> enabling real-time dispatch tracking, route optimization, and secure escrow payments.</p>
+      <p><b>Peer-to-peer parcel delivery platform</b> enabling real-time dispatch tracking, route optimization, and escrow payments.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
@@ -41,52 +87,38 @@
         <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>💡 SpendFlow</h3>
-      <p><b>AI-powered expense management software</b> designed to parse receipts, categorize business expenses automatically, and generate budget analytics.</p>
+      <p><b>AI-powered expense management</b> built to parse receipts, auto-categorize business spend, and generate budget analytics.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
         <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🪙 Naira4Coin</h3>
-      <p><b>FinTech crypto exchange platform</b> facilitating instant fiat-to-crypto transactions, secure wallet operations, and automated rate calculations.</p>
+      <p><b>FinTech crypto exchange platform</b> supporting instant fiat-to-crypto swaps, wallet security, and automated rate engines.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Open Source Contributions</h3>
-      <p>Maintaining developer utilities and community packages:</p>
-     ### 🛠 Open Source Contributions
-
-Maintaining security-first developer infrastructure and FinTech SDKs on npm ([https://npmjs.com](https://npmjs.com)):
-
-- **[webhookshield](https://npmjs.com)** — Zero-dependency, edge-compatible TypeScript/Node.js library for cryptographic webhook signature verification (Stripe, GitHub, Clerk, Shopify, Lemon Squeezy, Resend).
-- **[Nomba Node.js SDK](https://npmjs.com)** — Type-safe Node.js SDK for integrating Nomba payment infrastructure, transfers, and virtual accounts.
-- **[Mobilenig Enterprise](https://npmjs.com)** — Maintained TypeScript/Node.js wrapper (`v2.x`) for utility, airtime, and automated billing APIs.
-
-    </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Technical Ecosystem
+## ⚙️ Technical Ecosystem
 
 | Category | Core Technologies |
 | :--- | :--- |
-| **Mobile & Frontend** | `Flutter` • `Dart` • `Clean Architecture` • `State Management (GetX/Bloc)` |
-| **Backend & APIs** | `Node.js` • `NestJS` • `Laravel (PHP)` • `RESTful APIs` • `Microservices` |
-| **Cloud & DevOps** | `AWS (EC2, S3, Lambda)` • `Docker` • `CI/CD Pipelines` • `Linux Admin` |
-| **Databases & Cache** | `PostgreSQL` • `MySQL` • `Redis` • `Database Design & Query Tuning` |
-| **Integrations** | `Payment Gateways` • `OpenAI API` • `WebSockets` • `FinTech Infrastructure` |
+| **Mobile & Frontend** | `Flutter` • `Dart` • `React` • `Clean Architecture` • `Bloc / GetX` |
+| **Backend & APIs** | `Node.js` • `TypeScript` • `NestJS` • `Laravel (PHP)` • `REST & GraphQL` |
+| **Cloud & DevOps** | `AWS (EC2, S3, Lambda)` • `Docker` • `GitHub Actions CI/CD` • `Linux Admin` |
+| **Databases & Cache** | `PostgreSQL` • `MySQL` • `Redis` • `Query Optimization` |
+| **FinTech & AI** | `Payment Gateways` • `Webhook Security` • `OpenAI API` • `WebSockets` |
 
 ---
 
@@ -101,9 +133,9 @@ Maintaining security-first developer infrastructure and FinTech SDKs on npm ([ht
 
 ## 📫 Let's Connect
 
-Whether you're building a high-scale FinTech app, launching cloud infrastructure, or looking for technical collaboration, let's talk!
+Whether you're building a high-scale FinTech platform, collaborating on open-source tooling, or launching cloud infrastructure, feel free to reach out!
 
 - 💼 **LinkedIn**: [linkedin.com/in/ezekiel-adejobi](https://linkedin.com/in/ezekiel-adejobi)
 - 🐙 **GitHub**: [github.com/Ezeko](https://github.com/Ezeko)
-- 🌐 **Portfolio**: [https://github.com/ezeko](https://github.com/ezeko)
+- 📦 **npm Registry**: [https://npmjs.com](https://npmjs.com)
 - 📧 **Email**: [adejobiezekieladewole2017@gmail.com](mailto:adejobiezekieladewole2017@gmail.com)
