@@ -42,7 +42,7 @@ Published and actively maintained packages available via **[https://npmjs.com](h
       <br /><br />
       Zero-dependency, edge-compatible TypeScript &amp; Node.js library for timing-safe webhook signature verification (Stripe, GitHub, Clerk, Shopify, Lemon Squeezy, Resend).
       <br /><br />
-      <a href="https://npmjs.com"><img src="https://shields.io" alt="webhookshield version" /></a>
+      <a href="https://npmjs.com"><img src="https://shields.io" alt="webhookshield npm version" /></a>
       <img src="https://shields.io" alt="TypeScript" />
       <br /><br />
     </td>
@@ -53,7 +53,7 @@ Published and actively maintained packages available via **[https://npmjs.com](h
       Semantic caching engine designed to cut LLM API latency and token overhead by matching and serving contextually similar responses at the edge.
       <br /><br />
       <img src="https://shields.io" alt="TypeScript" />
-      <img src="https://shields.io" alt="LLM Infrastructure" />
+      <img src="https://shields.io" alt="AI Infrastructure" />
       <br /><br />
     </td>
   </tr>
@@ -112,9 +112,9 @@ Data & Cloud PostgreSQL · MySQL · Redis · AWS (EC2, S3, Lambda) · Docker · 
 
 <div align="center">
 
-<img height="155" src="https://vercel.app" alt="GitHub Stats" />
-&nbsp;&nbsp;
-<img height="155" src="https://vercel.app" alt="Top Languages" />
+<img src="https://vercel.app" alt="GitHub Stats" />
+&nbsp;
+<img src="https://vercel.app" alt="Top Languages" />
 
 <br /><br />
 
